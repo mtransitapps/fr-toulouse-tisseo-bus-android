@@ -104,7 +104,7 @@
 8400,0,'Fonbeauzard Mermoz',84
 8401,0,'Jeanne D''Arc',84
 8700,0,'Borderouge',87
-8901,0,'St Agne-SNCF',89
+8901,0,'St Agne SNCF',89
 8900,0,'U Paul Sabatier',89
 9000,0,'Colomiers Gare SNCF',90
 9001,0,'Oncopole Courrière',90
@@ -209,6 +209,8 @@
 20801,0,'Sept Deniers - Salvador Dali',208
 20900,0,'Fenouillet Ctre Cial - Entrée N',209
 20901,0,'La Vache',209
+21301,0,'Grand Rond',213
+21300,0,'MEETT',213
 21501,0,'Basso Cambo',215
 21500,0,'Portet Gare SNCF',215
 21601,0,'Basso Cambo',216
@@ -217,6 +219,10 @@
 21701,0,'Portet Gare SNCF',217
 22400,0,'Fonsorbes Lycée',224
 22401,0,'Muret Gare SNCF - Cimetière',224
+22501,0,'Arènes',225
+22500,0,'Aéroport',225
+22800,0,'Grand Rond',228
+22801,0,'Ramonville',228
 23000,0,'Bruguières Mairie',230
 23001,0,'La Vache',230
 26401,0,'Basso Cambo',264
