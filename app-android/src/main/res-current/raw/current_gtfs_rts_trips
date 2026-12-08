@@ -104,7 +104,7 @@
 8400,0,'Fonbeauzard Mermoz',84
 8401,0,'Jeanne D''Arc',84
 8700,0,'Borderouge',87
-8901,0,'St Agne SNCF',89
+8901,0,'St Agne-SNCF',89
 8900,0,'U Paul Sabatier',89
 9000,0,'Colomiers Gare SNCF',90
 9001,0,'Oncopole Courrière',90
@@ -221,8 +221,6 @@
 22401,0,'Muret Gare SNCF - Cimetière',224
 22501,0,'Arènes',225
 22500,0,'Aéroport',225
-22800,0,'Grand Rond',228
-22801,0,'Ramonville',228
 23000,0,'Bruguières Mairie',230
 23001,0,'La Vache',230
 26401,0,'Basso Cambo',264
